@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Investment Services | VIP Bank</title>
+<style>
+body{margin:0;font-family:Arial;background:#2c5364;color:white}
+.container{padding:60px}
+h1{color:gold}
+.box{background:rgba(255,255,255,0.1);padding:20px;border-radius:10px}
+.details{display:none}
+button{background:gold;padding:12px;border:none}
+</style>
+</head>
+<body>
+
+<div class="container">
+<h1>Investment & Wealth Management</h1>
+<p>
+Grow and secure your future with VIP Bank’s investment services.
+</p>
+
+<div class="box">
+<h3>Investment Options</h3>
+<p>Customized solutions for every risk profile.</p>
+<button onclick="invest()">View Investment Plans</button>
+
+<div class="details" id="inv">
+<ul>
+<li>Mutual Funds</li>
+<li>Fixed Deposits</li>
+<li>Government Bonds</li>
+<li>Retirement Planning</li>
+<li>Portfolio Management Services</li>
+</ul>
+</div>
+</div>
+</div>
+
+<script>
+function invest(){
+document.getElementById("inv").style.display="block";
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Online Banking | VIP Bank</title>
+<style>
+body{
+margin:0;
+font-family:Arial;
+background:linear-gradient(to right,#0f2027,#203a43,#2c5364);
+color:white;
+}
+.navbar{
+background:#1e3c72;
+padding:15px;
+display:flex;
+justify-content:space-between;
+}
+.navbar a{color:white;text-decoration:none;margin-left:15px}
+.navbar a:hover{color:gold}
+.container{padding:60px}
+h1{color:gold}
+.feature{
+background:rgba(255,255,255,0.08);
+padding:20px;
+margin:20px 0;
+border-radius:10px;
+}
+button{
+padding:12px 25px;
+background:gold;
+border:none;
+cursor:pointer;
+}
+.details{
+display:none;
+margin-top:20px;
+background:rgba(0,0,0,0.3);
+padding:20px;
+border-radius:10px;
+}
+</style>
+</head>
+<body>
+
+<div class="navbar">
+<b style="color:gold">VIP BANK</b>
+<div>
+<a href="index.html">Home</a>
+<a href="services.html">Services</a>
+</div>
+</div>
+
+<div class="container">
+<h1>Online Banking Services</h1>
+<p>
+VIP Bank Online Banking provides customers with secure digital access to banking services anytime, anywhere.
+</p>
+
+<div class="feature">
+<h3>✔ 24/7 Account Access</h3>
+<p>Check balance, mini statements, and transaction history.</p>
+</div>
+
+<div class="feature">
+<h3>✔ Secure Fund Transfer</h3>
+<p>Instant money transfer using NEFT, RTGS, and IMPS.</p>
+</div>
+
+<button onclick="show()">Learn Security Details</button>
+
+<div class="details" id="info">
+<h3>Security & Technology</h3>
+<ul>
+<li>256-bit SSL encryption</li>
+<li>OTP & biometric verification</li>
+<li>Automatic logout protection</li>
+<li>Real-time fraud monitoring system</li>
+</ul>
+</div>
+</div>
+
+<script>
+function show(){
+document.getElementById("info").style.display="block";
+}
+</script>
+
+</body>
+</html>

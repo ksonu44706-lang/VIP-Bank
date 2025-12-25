@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Customer Support | VIP Bank</title>
+<style>
+body{margin:0;font-family:Arial;background:#0f2027;color:white}
+.container{padding:60px}
+h1{color:gold}
+.box{background:rgba(255,255,255,0.1);padding:20px;border-radius:10px}
+.details{display:none}
+button{background:gold;padding:12px;border:none}
+</style>
+</head>
+<body>
+
+<div class="container">
+<h1>Customer Support Services</h1>
+<p>
+VIP Bank ensures reliable and professional customer assistance.
+</p>
+
+<div class="box">
+<h3>Support Channels</h3>
+<button onclick="support()">View Support Details</button>
+
+<div class="details" id="sup">
+<ul>
+<li>24/7 toll-free helpline</li>
+<li>Email & online chat support</li>
+<li>Branch assistance</li>
+<li>Fast complaint resolution system</li>
+</ul>
+</div>
+</div>
+</div>
+
+<script>
+function support(){
+document.getElementById("sup").style.display="block";
+}
+</script>
+
+</body>
+</html>

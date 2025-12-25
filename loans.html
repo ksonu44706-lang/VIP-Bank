@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Loans & Credit | VIP Bank</title>
+<style>
+body{margin:0;font-family:Arial;background:#203a43;color:white}
+.container{padding:60px}
+h1{color:gold}
+.card{
+background:rgba(255,255,255,0.1);
+padding:20px;
+margin:20px 0;
+border-radius:10px;
+}
+.details{display:none}
+button{padding:12px;background:gold;border:none}
+</style>
+</head>
+<body>
+
+<div class="container">
+<h1>Loans & Credit Facilities</h1>
+<p>
+VIP Bank offers flexible loan solutions for personal, housing, and business needs.
+</p>
+
+<div class="card">
+<h3>🏠 Home Loan</h3>
+<p>Affordable interest rates with long repayment tenure.</p>
+</div>
+
+<div class="card">
+<h3>🚗 Personal Loan</h3>
+<p>Quick approval with minimal documentation.</p>
+</div>
+
+<button onclick="loan()">View Loan Benefits</button>
+
+<div class="details" id="loanInfo">
+<ul>
+<li>Low EMI options</li>
+<li>Transparent loan policies</li>
+<li>Flexible repayment schedule</li>
+<li>Dedicated loan advisors</li>
+</ul>
+</div>
+</div>
+
+<script>
+function loan(){
+document.getElementById("loanInfo").style.display="block";
+}
+</script>
+
+</body>
+</html>

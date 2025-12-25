@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>VIP Bank | About Us</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+            color: white;
+        }
+
+        /* NAVBAR */
+        .navbar {
+            background: linear-gradient(to right, #1e3c72, #2a5298);
+            padding: 10px 25px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo-area {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo-area img {
+            width: 50px;
+            margin-right: 10px;
+        }
+
+        .logo-area span {
+            font-size: 22px;
+            font-weight: bold;
+            color: gold;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            margin-left: 15px;
+            font-size: 17px;
+            padding: 6px 12px;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .navbar a:hover {
+            background-color: gold;
+            color: black;
+        }
+
+        /* ABOUT SECTION */
+        .about {
+            padding: 60px 80px;
+        }
+
+        .about h1 {
+            font-size: 40px;
+            color: gold;
+            margin-bottom: 20px;
+        }
+
+        .about p {
+            font-size: 18px;
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+
+        .about-box {
+            background: rgba(0,0,0,0.4);
+            padding: 30px;
+            border-radius: 10px;
+            margin-top: 30px;
+        }
+
+        /* FOOTER */
+        .footer {
+            text-align: center;
+            padding: 15px;
+            background-color: rgba(0,0,0,0.5);
+            font-size: 14px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <div class="navbar">
+        <div class="logo-area">
+            <img src="logo.png" alt="VIP Bank Logo">
+            <span>VIP BANK</span>
+        </div>
+
+        <div>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Bank</a>
+            <a href="services.html">Services</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </div>
+
+    <!-- ABOUT CONTENT -->
+    <div class="about">
+        <h1>About VIP National Bank</h1>
+
+        <p>
+            VIP National Bank is a trusted financial institution committed to
+            providing secure, innovative, and customer-focused banking solutions.
+            We believe in transparency, trust, and long-term relationships with
+            our customers.
+        </p>
+
+        <p>
+            With modern technology and professional service, we aim to support
+            individuals and businesses in achieving their financial goals.
+            Our bank follows international security standards to ensure safe
+            and reliable banking for everyone.
+        </p>
+
+        <div class="about-box">
+            <p><b>✔ Established:</b> 2010</p>
+            <p><b>✔ Services:</b> Personal Banking, Business Banking, Online Banking</p>
+            <p><b>✔ Mission:</b> Secure and smart banking for a better future</p>
+            <p><b>✔ Vision:</b> To become a leading digital bank</p>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+        © 2025 VIP National Bank | Secure • Trusted • Professional
+    </div>
+
+    <!-- JAVASCRIPT (ADDED WITHOUT CHANGING ANY CODE) -->
+    <script>
+        // Page load message
+        window.addEventListener("load", function () {
+            console.log("VIP Bank About Page Loaded Successfully");
+        });
+
+        // Highlight navbar link on click
+        const navLinks = document.querySelectorAll(".navbar a");
+        navLinks.forEach(link => {
+            link.addEventListener("click", function () {
+                navLinks.forEach(l => {
+                    l.style.background = "none";
+                    l.style.color = "white";
+                });
+                this.style.background = "gold";
+                this.style.color = "black";
+            });
+        });
+
+        // Simple info alert when about box is clicked
+        const aboutBox = document.querySelector(".about-box");
+        if (aboutBox) {
+            aboutBox.addEventListener("click", function () {
+                alert("VIP National Bank – Trusted since 2010");
+            });
+        }
+    </script>
+
+</body>
+</html>
